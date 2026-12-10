@@ -1,0 +1,13 @@
+# Dart tooling
+.dart_tool/
+.packages
+build/
+doc/api/
+
+# Dependency lock file: this is a library, so it is not committed
+pubspec.lock
+
+# Editors
+.idea/
+*.iml
+.vscode/
